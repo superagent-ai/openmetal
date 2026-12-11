@@ -10,6 +10,7 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - "@fastify/helmet@13.1.1"
   - freestyle@0.2.13
+  - "@superagent-labs/site-guard@0.1.0"
 overrides:
   fast-uri@3: 3.1.7
   fast-uri@4: 4.1.4

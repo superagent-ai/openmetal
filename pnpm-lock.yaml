@@ -166,8 +166,8 @@ importers:
         specifier: 2.112.3
         version: 2.112.3(@opentelemetry/api@1.9.1)
       '@superagent-labs/site-guard':
-        specifier: 0.1.0
-        version: 0.1.0(next@16.3.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.62.1)(@types/node@24.12.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))
+        specifier: 0.2.0
+        version: 0.2.0(next@16.3.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.62.1)(@types/node@24.12.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))
       class-variance-authority:
         specifier: 0.7.1
         version: 0.7.1
@@ -2385,8 +2385,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@superagent-labs/site-guard@0.1.0':
-    resolution: {integrity: sha512-pqwv1lausslyTD8ow41Xf1pp3gHypLEgBw1cBKY8rn/6RtDP+8EO3O/f+20SMrYoO9OO8iEaLM4mlN4VDfncng==}
+  '@superagent-labs/site-guard@0.2.0':
+    resolution: {integrity: sha512-IB7+/phUEC8r5sD5rlhs5wRJHHS8Ix0I/v0tZyjS+aPJvhgKW6Q9TxWh3+HM/MpcGYD81tml1bS9sayrcAgSWg==}
     engines: {node: '>=20.9'}
     peerDependencies:
       next: '>=16'
@@ -7977,7 +7977,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
 
-  '@superagent-labs/site-guard@0.1.0(next@16.3.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.62.1)(@types/node@24.12.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))':
+  '@superagent-labs/site-guard@0.2.0(next@16.3.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.62.1)(@types/node@24.12.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))':
     dependencies:
       next: 16.3.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.62.1)(@types/node@24.12.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
 
